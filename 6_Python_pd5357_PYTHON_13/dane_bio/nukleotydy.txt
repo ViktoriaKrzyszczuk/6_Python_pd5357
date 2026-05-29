@@ -1,0 +1,4 @@
+Wyniki liczenia nukleotydów:
+Counter({'A': 4, 'G': 4, 'T': 4, 'C': 3})
+Czas utworzenia pliku:
+2026-05-29 17:17:02.465504
